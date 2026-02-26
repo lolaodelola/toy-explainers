@@ -18,6 +18,7 @@ Users who use assistive technologies, such as screen readers or braille devices,
 ## Non-goals
 - Accessiblity Mode will not be shareable across devices.
 
+## How it works
 When a user activates Accessibility Mode with their preferred mode of screen-reader, keyboard, or eye-tracker, simple-language, website authors can check for this using a `prefers-access-mode` media query. The media query will take the following keywords `screen-reader`, `keyboard`, `eye-tracker`, `simple-language`, this will then allow the website author to disable images, fonts and CSS where needed to reduce load or present writing in simpler language. 
 
 Website authors will also be able to learn more about the demographics of their users as they'll be better able to tailor their web experience.
